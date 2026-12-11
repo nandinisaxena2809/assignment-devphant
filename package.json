@@ -1,0 +1,23 @@
+{
+  "name": "seathold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SeatHold - a small seat booking app take-home assignment",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "start": "npm --workspace backend run start",
+    "build:frontend": "npm --workspace frontend run build",
+    "data:report": "npm --workspace backend run data:report",
+    "test": "npm --workspace backend run test",
+    "typecheck": "npm --workspace backend run typecheck && npm --workspace frontend run typecheck",
+    "race": "tsx scripts/race.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}
