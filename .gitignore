@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+.vite/
+
+# SQLite database and its WAL sidecars
+*.db
+*.db-wal
+*.db-shm
+backend/data/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
